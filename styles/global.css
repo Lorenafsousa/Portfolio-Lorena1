@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --red: #E3646E;
+  --purple: #BB72E9;
+  --blue: #3996DB;
+  --green: #82BC4F;
+  --yellow: #EABD5F;
+  --gray-1: #0D0E11;
+  --gray-2: #16181D;
+  --gray-3: #292C34;
+  --gray-4: #878EA1;
+  --gray-5: #C0C4CE;
+  --gray-6: #E2E4E9;
+
+}
+
+h1 {
+  font-family: 'Asap'; 
+  font-size: 52px;
+  line-height: 120%;
+  font-weight: bold;
+}
+
+h2 {
+  font-family: 'Asap';
+  font-size: 24px;
+  line-height: 120%;
+  font-weight: bold;
+}
+
+h3 {
+  font-family: 'Asap';
+  font-size: 16px;
+  line-height: 120%;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-family: 'Inconsolata';
+  font-size: 20px;
+  line-height: 120%;
+  font-weight: regular;
+}
+
+.text-md {
+  font-family: 'Maven Pro';
+  font-size: 16px;
+  line-height: 140%;
+  font-weight: regular;
+}
+
+.text-sm {
+  font-family: 'Maven Pro';
+  font-size: 14px;
+  line-height: 140%;
+  font-weight: regular;
+}
+
