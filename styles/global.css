@@ -10,54 +10,58 @@
   --blue: #3996DB;
   --green: #82BC4F;
   --yellow: #EABD5F;
-  --gray-1: #0D0E11;
-  --gray-2: #16181D;
-  --gray-3: #292C34;
-  --gray-4: #878EA1;
-  --gray-5: #C0C4CE;
-  --gray-6: #E2E4E9;
+  
+  --gray-1: #E2E4E9;
+  --gray-2: #C0C4CE;
+  --gray-3: #878EA1;
+  --gray-4: #292C34;
+  --gray-5: #16181D;
+  --gray-6: #0D0E11;
+
+    --asap: "Asap", serif;
+    --title-lg: 700 56px/120% var(--asap);
+    --title-md: 700 24px/120% var(--asap);
+    --title-sm: 700 16px/120% var(--asap);
+    --text-code: 700 26px/120% var(--asap);
+
+    --inconsolata: "Inconsolata", serif;
+    --subtitle: 400 20px/120% var(--inconsolata);
+
+    --maven-pro: "Maven Pro", serif;
+    --text-md: 400 16px/140% var(--maven-pro);
+    --text-sm: 400 14px/140% var(--maven-pro);
 
 }
 
-h1 {
-  font-family: 'Asap'; 
-  font-size: 52px;
-  line-height: 120%;
-  font-weight: bold;
+body {
+  top: 57px;
 }
 
-h2 {
-  font-family: 'Asap';
-  font-size: 24px;
-  line-height: 120%;
-  font-weight: bold;
+.container {
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
 }
 
-h3 {
-  font-family: 'Asap';
-  font-size: 16px;
-  line-height: 120%;
-  font-weight: bold;
+img {
+    max-width: 100%;
+    object-fit: cover;
 }
 
-.subtitle {
-  font-family: 'Inconsolata';
-  font-size: 20px;
-  line-height: 120%;
-  font-weight: regular;
+a {
+    text-decoration: none;
 }
 
-.text-md {
-  font-family: 'Maven Pro';
-  font-size: 16px;
-  line-height: 140%;
-  font-weight: regular;
+.grid {
+  display: grid;
 }
 
-.text-sm {
-  font-family: 'Maven Pro';
-  font-size: 14px;
-  line-height: 140%;
-  font-weight: regular;
+.grid-flow-col {
+  grid-auto-flow: column;
+}
+
+.top h3 {
+  font: var(--text-md);
+  color: var(--gray-1);
 }
 
